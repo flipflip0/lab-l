@@ -1,0 +1,36 @@
+### 1. GET list of tasks
+GET http://localhost:45641/todos
+Accept: application/json
+
+### 2. POST new task
+POST http://localhost:45641/todos
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": false,
+  "archived": false
+}
+
+### 3. PUT update task (completed = true)
+PUT http://localhost:45641/todos/u-1tvwB-K2Y
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": false
+}
+
+### 4. PUT update task (archived = true)
+PUT http://localhost:45641/todos/u-1tvwB-K2Y
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": true
+}
